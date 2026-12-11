@@ -1,0 +1,19 @@
+# Historial local de IPs / DNS de servidores BMC
+historial_bmc.json
+
+# Informes generados localmente (contienen datos de infraestructura)
+Auditoria_*.html
+Auditoria_*.csv
+Auditoria_*.xlsx
+Comparativa_*.html
+Comparativa_*.csv
+Comparativa_*.xlsx
+*.html
+*.csv
+*.xlsx
+
+# Archivos temporales del sistema y editores
+.DS_Store
+Thumbs.db
+*.log
+.vscode/

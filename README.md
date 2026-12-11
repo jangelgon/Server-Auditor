@@ -1,6 +1,6 @@
 # 🛡️ Auditor y Comparador de Servidores Redfish (GUI)
 
-![Versión](https://img.shields.io/badge/versi%C3%B3n-v1.3.0-purple?style=flat-square)
+![Versión](https://img.shields.io/github/v/release/jangelgon1/Auditor-Servidores-Redfish?label=versi%C3%B3n&style=flat-square&color=purple)
 ![Última actualización](https://img.shields.io/github/last-commit/jangelgon1/Auditor-Servidores-Redfish?label=%C3%BAltima%20actualizaci%C3%B3n&style=flat-square&color=teal)
 ![Licencia](https://img.shields.io/github/license/jangelgon1/Auditor-Servidores-Redfish?label=licencia&style=flat-square&color=blue)
 ![Plataforma](https://img.shields.io/badge/plataforma-Windows%20%7C%20PowerShell%205.1%2B-0078D6?style=flat-square)

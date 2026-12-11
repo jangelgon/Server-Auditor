@@ -1,13 +1,13 @@
 # 🛡️ Auditor y Comparador de Servidores Redfish (GUI)
 
-![Versión](https://img.shields.io/github/v/release/jangelgon/Auditor-Servidores-Redfish?label=versi%C3%B3n&style=flat-square&color=purple)
-![Última actualización](https://img.shields.io/github/last-commit/jangelgon/Auditor-Servidores-Redfish?label=%C3%BAltima%20actualizaci%C3%B3n&style=flat-square&color=teal)
-![Licencia](https://img.shields.io/github/license/jangelgon/Auditor-Servidores-Redfish?label=licencia&style=flat-square&color=blue)
+![Versión](https://img.shields.io/github/v/release/jangelgon/Server-Auditor?label=versi%C3%B3n&style=flat-square&color=purple)
+![Última actualización](https://img.shields.io/github/last-commit/jangelgon/Server-Auditor?label=%C3%BAltima%20actualizaci%C3%B3n&style=flat-square&color=teal)
+![Licencia](https://img.shields.io/github/license/jangelgon/Server-Auditor?label=licencia&style=flat-square&color=blue)
 ![Plataforma](https://img.shields.io/badge/plataforma-Windows%20%7C%20PowerShell%205.1%2B-0078D6?style=flat-square)
 ![Dependencias](https://img.shields.io/badge/dependencias-cero%20(nativo)-brightgreen?style=flat-square)
 ![Protocolo](https://img.shields.io/badge/API-Redfish%20v1-orange?style=flat-square)
 ![Exportación](https://img.shields.io/badge/exportaci%C3%B3n-XLSX%20%7C%20HTML%20%7C%20CSV-217346?style=flat-square)
-![Tamaño](https://img.shields.io/github/repo-size/jangelgon/Auditor-Servidores-Redfish?label=tama%C3%B1o&style=flat-square&color=lightgrey)
+![Tamaño](https://img.shields.io/github/repo-size/jangelgon/Server-Auditor?label=tama%C3%B1o&style=flat-square&color=lightgrey)
 
 Herramienta gráfica (Windows Forms) escrita en **PowerShell nativo** para auditar el inventario de hardware, firmware y salud de servidores físicos a través de la API estándar **Redfish** (compatible con Dell iDRAC, HPE iLO, Lenovo XCC, Supermicro BMC, etc.) y comparar hasta **5 servidores simultáneamente**.
 
